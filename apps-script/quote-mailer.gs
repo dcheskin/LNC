@@ -13,7 +13,7 @@
  * After editing this file: Deploy → Manage deployments → Edit → New version
  * (the URL stays the same).
  */
-const TO = 'ben@lnccollision.com';
+const TO = 'ben@lnccollision.com,Teamlnc@outlook.com';
 
 function doPost(e) {
   try {
