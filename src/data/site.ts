@@ -15,7 +15,7 @@ export const site = {
   email: 'ben@lnccollision.com',
   // Google Apps Script web app that emails Get a Quote requests (with photos)
   // to `email`. Code + deploy steps: apps-script/quote-mailer.gs.
-  quoteEndpoint: '',
+  quoteEndpoint: 'https://script.google.com/macros/s/AKfycbwqKvrv-xibdYLZObhvmgBRahBj6j7r_hnk61KBW1a9SK3Behu8OTmrgHPaxVSVuQev/exec',
   address: {
     street: '27622 Camino Capistrano, Suite D',
     city: 'Laguna Niguel',
